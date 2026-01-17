@@ -111,6 +111,10 @@ importers:
         version: 20.19.30
 
   packages/simulator:
+    dependencies:
+      '@circuit-checker/shared':
+        specifier: workspace:*
+        version: link:../shared
     devDependencies:
       '@types/node':
         specifier: ^20.11.5

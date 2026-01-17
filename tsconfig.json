@@ -29,10 +29,7 @@
     // Language and Environment
     "target": "ES2022",
     "lib": ["ES2022"],
-    "useDefineForClassFields": true,
-
-    // Completeness
-    "allowImportingTsExtensions": true
+    "useDefineForClassFields": true
   },
   "exclude": ["node_modules", "dist", "build", ".auto-claude"]
 }

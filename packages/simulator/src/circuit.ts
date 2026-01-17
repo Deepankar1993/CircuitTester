@@ -70,7 +70,7 @@ export class CircuitSimulator {
     }
 
     // Basic simulation - calculate results for each component
-    const results: SimulationResult[] = circuit.components.map((component) => {
+    const results: SimulationResult[] = circuit.components.map((component): SimulationResult => {
       // Placeholder simulation logic
       // In a real implementation, this would solve circuit equations
       return {

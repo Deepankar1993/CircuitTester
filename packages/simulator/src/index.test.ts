@@ -223,8 +223,8 @@ describe('Simulator Package', () => {
         expect(output.success).toBe(true);
         expect(output.circuitId).toBe('circuit-1');
         expect(output.results).toHaveLength(2);
-        expect(output.results[0].componentId).toBe('R1');
-        expect(output.results[1].componentId).toBe('R2');
+        expect(output.results[0]?.componentId).toBe('R1');
+        expect(output.results[1]?.componentId).toBe('R2');
         expect(output.errors).toBeUndefined();
       });
 
