@@ -127,12 +127,12 @@
     "zip",
     "zsh"
   ],
-  "stack_commands": [],
+  "stack_commands": ["pnpm", "npm", "node", "npx"],
   "script_commands": [],
   "custom_commands": [],
   "detected_stack": {
-    "languages": [],
-    "package_managers": [],
+    "languages": ["typescript", "javascript"],
+    "package_managers": ["pnpm"],
     "frameworks": [],
     "databases": [],
     "infrastructure": [],
