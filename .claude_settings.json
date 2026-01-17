@@ -1,0 +1,39 @@
+{
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true
+  },
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Read(./**)",
+      "Write(./**)",
+      "Edit(./**)",
+      "Glob(./**)",
+      "Grep(./**)",
+      "Read(/Users/deep-hn-wk/Documents/GitHub/curcuit-checker/.auto-claude/worktrees/tasks/001-project-scaffolding-monorepo-setup/**)",
+      "Write(/Users/deep-hn-wk/Documents/GitHub/curcuit-checker/.auto-claude/worktrees/tasks/001-project-scaffolding-monorepo-setup/**)",
+      "Edit(/Users/deep-hn-wk/Documents/GitHub/curcuit-checker/.auto-claude/worktrees/tasks/001-project-scaffolding-monorepo-setup/**)",
+      "Glob(/Users/deep-hn-wk/Documents/GitHub/curcuit-checker/.auto-claude/worktrees/tasks/001-project-scaffolding-monorepo-setup/**)",
+      "Grep(/Users/deep-hn-wk/Documents/GitHub/curcuit-checker/.auto-claude/worktrees/tasks/001-project-scaffolding-monorepo-setup/**)",
+      "Read(/Users/deep-hn-wk/Documents/GitHub/curcuit-checker/.auto-claude/worktrees/tasks/001-project-scaffolding-monorepo-setup/.auto-claude/specs/001-project-scaffolding-monorepo-setup/**)",
+      "Write(/Users/deep-hn-wk/Documents/GitHub/curcuit-checker/.auto-claude/worktrees/tasks/001-project-scaffolding-monorepo-setup/.auto-claude/specs/001-project-scaffolding-monorepo-setup/**)",
+      "Edit(/Users/deep-hn-wk/Documents/GitHub/curcuit-checker/.auto-claude/worktrees/tasks/001-project-scaffolding-monorepo-setup/.auto-claude/specs/001-project-scaffolding-monorepo-setup/**)",
+      "Read(/Users/deep-hn-wk/Documents/GitHub/curcuit-checker/.auto-claude/**)",
+      "Write(/Users/deep-hn-wk/Documents/GitHub/curcuit-checker/.auto-claude/**)",
+      "Edit(/Users/deep-hn-wk/Documents/GitHub/curcuit-checker/.auto-claude/**)",
+      "Glob(/Users/deep-hn-wk/Documents/GitHub/curcuit-checker/.auto-claude/**)",
+      "Grep(/Users/deep-hn-wk/Documents/GitHub/curcuit-checker/.auto-claude/**)",
+      "Bash(*)",
+      "WebFetch(*)",
+      "WebSearch(*)",
+      "mcp__context7__resolve-library-id(*)",
+      "mcp__context7__get-library-docs(*)",
+      "mcp__graphiti-memory__search_nodes(*)",
+      "mcp__graphiti-memory__search_facts(*)",
+      "mcp__graphiti-memory__add_episode(*)",
+      "mcp__graphiti-memory__get_episodes(*)",
+      "mcp__graphiti-memory__get_entity_edge(*)"
+    ]
+  }
+}

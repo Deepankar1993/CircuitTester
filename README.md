@@ -44,9 +44,9 @@ circuit-checker/
 
 ### Prerequisites
 
-- Node.js 18+
-- pnpm 8+
-- PostgreSQL 14+
+- **Node.js** 18.0.0 or higher
+- **pnpm** 8.15.0 or higher (automatically enforced via `packageManager` field)
+- **PostgreSQL** 14+ (required when database features are implemented)
 
 ### Installation
 
@@ -55,34 +55,65 @@ circuit-checker/
 git clone https://github.com/yourusername/circuit-checker.git
 cd circuit-checker
 
-# Install dependencies
+# Install dependencies across all workspace packages
 pnpm install
 
-# Set up environment variables
-cp apps/api/.env.example apps/api/.env
-cp apps/web/.env.example apps/web/.env
-
-# Run database migrations
-pnpm db:migrate
-
-# Start development servers
-pnpm dev
+# Set up environment variables (when needed)
+# cp apps/api/.env.example apps/api/.env
+# cp apps/web/.env.example apps/web/.env
 ```
+
+The monorepo includes:
+- `apps/web` - React 18 + Vite + TypeScript frontend
+- `apps/api` - Express + TypeScript backend
+- `packages/shared` - Shared types and utilities
+- `packages/simulator` - Circuit simulation engine
 
 ### Development
 
 ```bash
-# Run all apps in development mode
+# Run all apps in development mode (parallel execution)
 pnpm dev
 
-# Run tests
+# Build all packages
+pnpm build
+
+# Run all tests across the monorepo
 pnpm test
 
-# Type checking
+# Run tests in watch mode
+pnpm test:watch
+
+# Type check all packages
 pnpm typecheck
 
-# Linting
+# Lint all packages
 pnpm lint
+
+# Auto-fix linting issues
+pnpm lint:fix
+
+# Format code with Prettier
+pnpm format
+
+# Check code formatting
+pnpm format:check
+
+# Clean all build artifacts and node_modules
+pnpm clean
+```
+
+### Working with Individual Packages
+
+```bash
+# Run commands in a specific package
+pnpm --filter @circuit-checker/web dev
+pnpm --filter @circuit-checker/api test
+pnpm --filter @circuit-checker/shared build
+
+# Or navigate to the package directory
+cd apps/web
+pnpm dev
 ```
 
 ## Supported Components
@@ -132,7 +163,14 @@ Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md)
 
 ## Roadmap
 
+### Infrastructure
 - [x] Design document
+- [x] **Monorepo setup** - pnpm workspaces, TypeScript, ESLint, Prettier, Vitest
+- [x] **CI/CD** - GitHub Actions for type-checking, linting, and testing
+- [ ] Database schema and Prisma setup
+- [ ] Authentication system
+
+### Features
 - [ ] **Slice 1:** Basic DC circuit (resistor + battery)
 - [ ] **Slice 2:** Add capacitor + oscilloscope
 - [ ] **Slice 3:** Add inductor + AC source
